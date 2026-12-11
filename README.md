@@ -1,6 +1,6 @@
 # BMPD
 
-Code for **BMPD: Beamwise Motion Polar Decomposition for Cross-User Gesture Recognition Using Millimeter-Wave Sensing**.
+Code accompanying our [article published in *Sensors*](https://doi.org/10.3390/s26237427).
 
 The repository contains the BMPD and dimension-matched FrameDiff experiments with LiteCNN and ResNet-18. Both representations are evaluated with the same eight-fold leave-one-user-out (LOUO) splits and training seeds 42, 43, and 44.
 
@@ -72,7 +72,7 @@ The seven consecutive 77-window blocks reproduce the published split but cannot 
 
 ## Results
 
-The following results were obtained with the protocol above and are reported in the manuscript.
+The following results were obtained with the protocol above and are reported in the article.
 
 | Backbone | Method | Accuracy (%) | Macro-F1 (%) | Worst user (%) | Seed SD (pp) |
 |---|---|---:|---:|---:|---:|
@@ -82,6 +82,12 @@ The following results were obtained with the protocol above and are reported in 
 | ResNet-18 | BMPD | 83.15 | 82.99 | 75.26 | 0.39 |
 
 BMPD and FrameDiff are compared within each backbone. The absolute LiteCNN and ResNet-18 results are not used as an architecture ranking because their training schedules differ.
+
+## Citation
+
+If you use this code in your research, please cite our article:
+
+Neshov, N., Bozhilov, I., Petkova, R., Manolova, A., and Poulkov, V. (2026). BMPD: Beamwise Motion Polar Decomposition for Cross-User Gesture Recognition Using Millimeter-Wave Sensing. *Sensors*, 26(23), 7427. [doi:10.3390/s26237427](https://doi.org/10.3390/s26237427)
 
 ## References
 

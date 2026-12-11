@@ -89,6 +89,10 @@ If you use this code in your research, please cite our article:
 
 Neshov, N., Bozhilov, I., Petkova, R., Manolova, A., and Poulkov, V. (2026). BMPD: Beamwise Motion Polar Decomposition for Cross-User Gesture Recognition Using Millimeter-Wave Sensing. *Sensors*, 26(23), 7427. [doi:10.3390/s26237427](https://doi.org/10.3390/s26237427)
 
+## License
+
+The code in this repository is available under the [MIT License](LICENSE).
+
 ## References
 
 - [mmHSense: Multi-Modal and Distributed mmWave ISAC Datasets for Human Sensing](https://doi.org/10.1109/ACCESS.2026.3691174)

@@ -87,7 +87,11 @@ BMPD and FrameDiff are compared within each backbone. The absolute LiteCNN and R
 
 If you use this code in your research, please cite our article:
 
-Neshov, N., Bozhilov, I., Petkova, R., Manolova, A., and Poulkov, V. (2026). BMPD: Beamwise Motion Polar Decomposition for Cross-User Gesture Recognition Using Millimeter-Wave Sensing. *Sensors*, 26(23), 7427. [doi:10.3390/s26237427](https://doi.org/10.3390/s26237427)
+Nikolay Neshov, Ivaylo Bozhilov, Radostina Petkova, Agata Manolova, and Vladimir Poulkov (2026). BMPD: Beamwise Motion Polar Decomposition for Cross-User Gesture Recognition Using Millimeter-Wave Sensing. *Sensors*, 26(23), 7427. [doi:10.3390/s26237427](https://doi.org/10.3390/s26237427)
+
+## Funding
+
+This research was funded by the Research, Innovation and Digitalisation for Smart Transformation Programme through the Ministry of Education and Science of the Republic of Bulgaria, Executive Agency “Programme Education”, under project **BG16RFPR002-1.009-0001**, “Enabling Research Excellence Network in Integrated Sensing and Communications for 6G (ENCORE-6G)”.
 
 ## References
 
